@@ -8,24 +8,6 @@ This project is designed as a luxury boutique landing page featuring elegant lay
 
 ---
 
-## ✨ Live Demo
-
-🔗 https://your-github-pages-link
-
----
-
-## 📸 Preview
-
-> Add screenshots of your homepage here.
-
-Example:
-
-- Hero Section
-- Categories
-- New Arrivals
-- Contact Section
-
----
 
 ## ✨ Features
 
